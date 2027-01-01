@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.DS_Store
+
+# Large files that prepare_data.py downloads or builds.
+raw/
+data_full.csv
+data_full.metadata.json

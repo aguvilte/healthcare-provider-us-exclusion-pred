@@ -1,0 +1,17 @@
+{
+  "cms_url": "https://data.cms.gov/sites/default/files/2025-11/ac110c46-3429-4f3c-9348-56f0a5312cb8/MUP_PHY_R25_P07_V20_D19_Prov.csv",
+  "cms_sha256": "bd789342af70524356be846953a5c1943a041e423760c4c481f6dd64178f79b4",
+  "leie_url": "https://oig.hhs.gov/exclusions/downloadables/UPDATED.csv",
+  "leie_sha256": "af5addad6153c81b10233b3b29bf7b4c9890a4a9010898a60a97e3aab17c8992",
+  "target_window": [
+    "2020-01-01",
+    "2024-12-31"
+  ],
+  "population": {
+    "providers": 1155368,
+    "excluded": 529,
+    "excluded_fraud": 304
+  },
+  "rows_written": 100529,
+  "seed": 42
+}

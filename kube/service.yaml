@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: provider-exclusion
+spec:
+  type: ClusterIP
+  selector:
+    app: provider-exclusion
+  ports:
+    - port: 80
+      targetPort: 9696

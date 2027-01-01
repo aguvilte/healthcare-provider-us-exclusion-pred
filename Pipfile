@@ -1,0 +1,27 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+numpy = "==2.5.4"
+pandas = "==3.1.0"
+scikit-learn = "==1.9.1"
+flask = "*"
+gunicorn = "*"
+xgboost = "*"
+
+[dev-packages]
+matplotlib = "==3.11.2"
+jupyterlab = "*"
+ipykernel = "*"
+
+[requires]
+python_version = "3.14"
+
+[scripts]
+data = "python prepare_data.py"
+train = "python train.py"
+predict = "python predict.py"
+serve = "gunicorn --bind 0.0.0.0:9696 predict:app"
+notebook = "jupyter lab"

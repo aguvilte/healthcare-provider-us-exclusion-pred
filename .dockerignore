@@ -1,0 +1,11 @@
+# Send only inference files to Docker; exclude datasets, notebooks and secrets.
+**
+!Dockerfile
+!.dockerignore
+!Pipfile
+!Pipfile.lock
+!predict.py
+!train.py
+!lambda_function.py
+!model.bin
+!aws/Dockerfile
