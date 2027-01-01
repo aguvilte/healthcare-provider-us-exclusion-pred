@@ -66,8 +66,8 @@ To work with every provider, run `python prepare_data.py --full`, which writes `
 Clone the repository first:
 
 ```bash
-git clone https://github.com/aguvilte/healthcare-provider-us-fraud-detection.git
-cd healthcare-provider-us-fraud-detection
+git clone https://github.com/aguvilte/healthcare-provider-us-exclusion-pred.git
+cd healthcare-provider-us-exclusion-pred
 ```
 
 Install Python 3.14 and Pipenv (`pip install pipenv`), then run these commands from this project directory:
